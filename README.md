@@ -155,7 +155,7 @@ Found when reviewing the code after the analysis. **None has been fixed:** the s
 
 ## Related project
 
-[my-analysis](https://github.com/levoule/my-analysis): a later Python re-analysis of the market-level test.
+[sentiment-gap-ai-replication](https://github.com/levoule/sentiment-gap-ai-replication): a later Python re-analysis of the market-level test.
 
 ## References
 
