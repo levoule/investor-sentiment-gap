@@ -1,0 +1,49 @@
+# Licensed data (CRSP, Compustat, CCM) and anything derived from them
+raw_wrds/
+temp_data/
+*.dta
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+
+# Stata output
+*.smcl
+*.log
+*.gph
+*.rtf
+*.png
+*.pdf
+
+# Generated folders: keep only the README and selected results
+logs/*
+tables/*
+figures/*
+!logs/README.md
+!tables/README.md
+!figures/README.md
+!figures/*.png
+!tables/table1_summary_aggregate.rtf
+!tables/table2_orthogonalization.rtf
+!tables/table3_correlation.rtf
+
+# Thesis documents and private notes
+*.doc
+*.docx
+*handoff*
+*proposal*
+thesis_data_and_process.md
+
+# Large files and archives
+*.zip
+*.7z
+*.rar
+*.gz
+*.parquet
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
